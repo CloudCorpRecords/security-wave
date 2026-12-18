@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:38:42Z",
+ "generated_at": "2026-12-18T16:56:06Z",
  "generated_by": "scripts/update-data.mjs, the scheduled pipeline. Every block is derived from its named source; see SELF-UPDATE.md.",
  "tools": {
   "hookcheck": {
@@ -183,7 +183,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:44.608Z"
+    "checked_at": "2026-12-18T16:56:08.422Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -191,7 +191,7 @@
     "safe": 5,
     "risky": 1,
     "unknown": 12,
-    "checked_at": "2026-12-18T11:38:44.662Z"
+    "checked_at": "2026-12-18T16:56:08.492Z"
    }
   },
   {
@@ -204,7 +204,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:45.063Z"
+    "checked_at": "2026-12-18T16:56:08.919Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -212,7 +212,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-18T11:38:45.105Z"
+    "checked_at": "2026-12-18T16:56:08.977Z"
    }
   },
   {
@@ -225,7 +225,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:45.450Z"
+    "checked_at": "2026-12-18T16:56:09.413Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -233,7 +233,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-18T11:38:45.492Z"
+    "checked_at": "2026-12-18T16:56:09.473Z"
    }
   },
   {
@@ -246,7 +246,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:45.886Z"
+    "checked_at": "2026-12-18T16:56:09.888Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -254,7 +254,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 8,
-    "checked_at": "2026-12-18T11:38:45.929Z"
+    "checked_at": "2026-12-18T16:56:09.947Z"
    }
   },
   {
@@ -267,7 +267,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:46.329Z"
+    "checked_at": "2026-12-18T16:56:10.449Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -275,7 +275,7 @@
     "safe": 5,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-18T11:38:46.371Z"
+    "checked_at": "2026-12-18T16:56:10.506Z"
    }
   },
   {
@@ -288,7 +288,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:46.780Z"
+    "checked_at": "2026-12-18T16:56:10.950Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -296,7 +296,7 @@
     "safe": 5,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-18T11:38:46.822Z"
+    "checked_at": "2026-12-18T16:56:11.006Z"
    }
   },
   {
@@ -309,7 +309,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:47.212Z"
+    "checked_at": "2026-12-18T16:56:11.430Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -317,7 +317,7 @@
     "safe": 7,
     "risky": 1,
     "unknown": 8,
-    "checked_at": "2026-12-18T11:38:47.258Z"
+    "checked_at": "2026-12-18T16:56:11.487Z"
    }
   },
   {
@@ -330,7 +330,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:47.653Z"
+    "checked_at": "2026-12-18T16:56:11.909Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -338,7 +338,7 @@
     "safe": 2,
     "risky": 1,
     "unknown": 15,
-    "checked_at": "2026-12-18T11:38:47.699Z"
+    "checked_at": "2026-12-18T16:56:11.971Z"
    }
   },
   {
@@ -351,7 +351,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:49.763Z"
+    "checked_at": "2026-12-18T16:56:14.314Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -359,7 +359,7 @@
     "safe": 3,
     "risky": 15,
     "unknown": 47,
-    "checked_at": "2026-12-18T11:38:50.113Z"
+    "checked_at": "2026-12-18T16:56:14.835Z"
    }
   },
   {
@@ -372,7 +372,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:50.624Z"
+    "checked_at": "2026-12-18T16:56:15.349Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -380,7 +380,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-18T11:38:50.666Z"
+    "checked_at": "2026-12-18T16:56:15.406Z"
    }
   },
   {
@@ -393,7 +393,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:51.064Z"
+    "checked_at": "2026-12-18T16:56:15.891Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -401,7 +401,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-18T11:38:51.105Z"
+    "checked_at": "2026-12-18T16:56:15.946Z"
    }
   },
   {
@@ -414,7 +414,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:51.555Z"
+    "checked_at": "2026-12-18T16:56:16.398Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -422,7 +422,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-18T11:38:51.598Z"
+    "checked_at": "2026-12-18T16:56:16.453Z"
    }
   },
   {
@@ -435,7 +435,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:52.010Z"
+    "checked_at": "2026-12-18T16:56:16.903Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -443,7 +443,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-18T11:38:52.053Z"
+    "checked_at": "2026-12-18T16:56:16.965Z"
    }
   },
   {
@@ -455,7 +455,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:52.489Z"
+    "checked_at": "2026-12-18T16:56:17.456Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -463,7 +463,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-18T11:38:52.538Z"
+    "checked_at": "2026-12-18T16:56:17.519Z"
    },
    "head": "30bf88fe8496"
   },
@@ -476,7 +476,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:52.918Z"
+    "checked_at": "2026-12-18T16:56:17.907Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -484,7 +484,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-18T11:38:52.960Z"
+    "checked_at": "2026-12-18T16:56:17.963Z"
    },
    "head": "e1d357f521ab"
   },
@@ -497,7 +497,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-18T11:38:53.340Z"
+    "checked_at": "2026-12-18T16:56:18.486Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -505,13 +505,13 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-18T11:38:53.386Z"
+    "checked_at": "2026-12-18T16:56:18.547Z"
    },
    "head": "f4d5a1edf264"
   }
  ],
  "pipeline": {
-  "last_scan_at": "2026-12-18T11:38:42Z",
+  "last_scan_at": "2026-12-18T16:56:06Z",
   "interval_minutes": 15,
   "note": "Scans run every 15 minutes; the stamp moves when a scan changes the data."
  }

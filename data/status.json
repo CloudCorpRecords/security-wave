@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:38:46Z",
+ "generated_at": "2026-12-25T00:46:44Z",
  "generated_by": "scripts/update-data.mjs, the scheduled pipeline. Every block is derived from its named source; see SELF-UPDATE.md.",
  "tools": {
   "hookcheck": {
@@ -175,7 +175,7 @@
  "watchlist": [
   {
    "repo": "CloudCorpRecords/greenlight",
-   "head": "87c9ed9e4167",
+   "head": "244a5ff8da9b",
    "actionpin": {
     "verdict": "PINNED",
     "total": 13,
@@ -183,7 +183,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:48.727Z"
+    "checked_at": "2026-12-25T00:46:46.533Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -191,7 +191,7 @@
     "safe": 5,
     "risky": 1,
     "unknown": 12,
-    "checked_at": "2026-12-24T20:38:48.819Z"
+    "checked_at": "2026-12-25T00:46:46.600Z"
    }
   },
   {
@@ -204,7 +204,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:49.104Z"
+    "checked_at": "2026-12-25T00:46:47.025Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -212,7 +212,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-24T20:38:49.176Z"
+    "checked_at": "2026-12-25T00:46:47.081Z"
    }
   },
   {
@@ -225,7 +225,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:49.448Z"
+    "checked_at": "2026-12-25T00:46:47.452Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -233,7 +233,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-24T20:38:49.518Z"
+    "checked_at": "2026-12-25T00:46:47.513Z"
    }
   },
   {
@@ -246,7 +246,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:49.756Z"
+    "checked_at": "2026-12-25T00:46:47.911Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -254,7 +254,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 8,
-    "checked_at": "2026-12-24T20:38:49.831Z"
+    "checked_at": "2026-12-25T00:46:47.966Z"
    }
   },
   {
@@ -267,7 +267,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:50.230Z"
+    "checked_at": "2026-12-25T00:46:48.351Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -275,7 +275,7 @@
     "safe": 5,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-24T20:38:50.300Z"
+    "checked_at": "2026-12-25T00:46:48.407Z"
    }
   },
   {
@@ -288,7 +288,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:50.724Z"
+    "checked_at": "2026-12-25T00:46:48.802Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -296,7 +296,7 @@
     "safe": 5,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-24T20:38:50.797Z"
+    "checked_at": "2026-12-25T00:46:48.859Z"
    }
   },
   {
@@ -309,7 +309,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:51.056Z"
+    "checked_at": "2026-12-25T00:46:49.252Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -317,7 +317,7 @@
     "safe": 7,
     "risky": 1,
     "unknown": 8,
-    "checked_at": "2026-12-24T20:38:51.131Z"
+    "checked_at": "2026-12-25T00:46:49.310Z"
    }
   },
   {
@@ -330,7 +330,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:51.380Z"
+    "checked_at": "2026-12-25T00:46:49.733Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -338,12 +338,12 @@
     "safe": 2,
     "risky": 1,
     "unknown": 15,
-    "checked_at": "2026-12-24T20:38:51.461Z"
+    "checked_at": "2026-12-25T00:46:49.794Z"
    }
   },
   {
    "repo": "CloudCorpRecords/xod",
-   "head": "415fd7861a3b",
+   "head": "9d8b946b9935",
    "actionpin": {
     "verdict": "PINNED",
     "total": 30,
@@ -351,7 +351,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:53.998Z"
+    "checked_at": "2026-12-25T00:46:52.582Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -359,12 +359,12 @@
     "safe": 3,
     "risky": 15,
     "unknown": 47,
-    "checked_at": "2026-12-24T20:38:54.670Z"
+    "checked_at": "2026-12-25T00:46:53.074Z"
    }
   },
   {
    "repo": "CloudCorpRecords/hookcheck",
-   "head": "1cccd17b8588",
+   "head": "7ee7c03da376",
    "actionpin": {
     "verdict": "PINNED",
     "total": 8,
@@ -372,7 +372,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:55.002Z"
+    "checked_at": "2026-12-25T00:46:53.644Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -380,12 +380,12 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-24T20:38:55.076Z"
+    "checked_at": "2026-12-25T00:46:53.698Z"
    }
   },
   {
    "repo": "CloudCorpRecords/actionpin",
-   "head": "6260825fcb31",
+   "head": "af542240cf9e",
    "actionpin": {
     "verdict": "PINNED",
     "total": 8,
@@ -393,7 +393,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:55.324Z"
+    "checked_at": "2026-12-25T00:46:54.122Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -401,12 +401,12 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-24T20:38:55.396Z"
+    "checked_at": "2026-12-25T00:46:54.179Z"
    }
   },
   {
    "repo": "CloudCorpRecords/injectcheck",
-   "head": "7435b1946c89",
+   "head": "a229c577725b",
    "actionpin": {
     "verdict": "PINNED",
     "total": 8,
@@ -414,7 +414,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:55.735Z"
+    "checked_at": "2026-12-25T00:46:54.673Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -422,7 +422,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-24T20:38:55.807Z"
+    "checked_at": "2026-12-25T00:46:54.730Z"
    }
   },
   {
@@ -435,7 +435,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:56.073Z"
+    "checked_at": "2026-12-25T00:46:55.263Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -443,7 +443,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-24T20:38:56.147Z"
+    "checked_at": "2026-12-25T00:46:55.327Z"
    }
   },
   {
@@ -455,7 +455,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:56.421Z"
+    "checked_at": "2026-12-25T00:46:55.789Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -463,9 +463,9 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-24T20:38:56.502Z"
+    "checked_at": "2026-12-25T00:46:55.852Z"
    },
-   "head": "30bf88fe8496"
+   "head": "85ec84f99662"
   },
   {
    "repo": "CloudCorpRecords/depguard",
@@ -476,7 +476,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:56.755Z"
+    "checked_at": "2026-12-25T00:46:56.268Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -484,7 +484,7 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-24T20:38:56.825Z"
+    "checked_at": "2026-12-25T00:46:56.324Z"
    },
    "head": "e1d357f521ab"
   },
@@ -497,7 +497,7 @@
     "mutable": 0,
     "branch": 0,
     "local": 0,
-    "checked_at": "2026-12-24T20:38:57.076Z"
+    "checked_at": "2026-12-25T00:46:56.723Z"
    },
    "hookcheck": {
     "verdict": "REVIEW",
@@ -505,13 +505,13 @@
     "safe": 4,
     "risky": 1,
     "unknown": 7,
-    "checked_at": "2026-12-24T20:38:57.153Z"
+    "checked_at": "2026-12-25T00:46:56.781Z"
    },
    "head": "f4d5a1edf264"
   }
  ],
  "pipeline": {
-  "last_scan_at": "2026-12-24T20:38:46Z",
+  "last_scan_at": "2026-12-25T00:46:44Z",
   "interval_minutes": 15,
   "note": "Scans run every 15 minutes; the stamp moves when a scan changes the data."
  }
